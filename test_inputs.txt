@@ -1,0 +1,29 @@
+Merge Sort Input
+
+12 11 13 5 6 7
+
+--------------------
+
+Binary Search Input
+
+Array:
+2 4 6 8 10 12 14
+
+Search Key:
+10
+
+--------------------
+
+Fractional Knapsack Input
+
+Items
+
+Value Weight
+
+60 10
+
+100 20
+
+120 30
+
+Capacity = 50

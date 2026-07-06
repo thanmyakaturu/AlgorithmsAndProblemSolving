@@ -1,0 +1,24 @@
+# Report
+
+## Merge Sort
+
+Chosen because it is an efficient sorting algorithm.
+
+Complexity:
+O(n log n)
+
+## Binary Search
+
+Chosen because it searches efficiently in sorted arrays.
+
+Complexity:
+O(log n)
+
+## Fractional Knapsack
+
+Chosen because it is a classic greedy algorithm.
+
+Complexity:
+O(n log n)
+
+Runtime was measured using the chrono library in C++.
